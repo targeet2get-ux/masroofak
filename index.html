@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <!-- viewport-fit=cover lets the app draw under the iPhone notch; safe-area insets handle padding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+    <title>مصروفك</title>
+    <meta name="description" content="مصروفك — تابع مصاريفك وميزانيتك، والتسجيل بيتم لوحده من رسائل البنك." />
+
+    <!-- Installable web app (Add to Home Screen). Paths are relative so the app works under /masroofak/. -->
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#2D3FCF" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="مصروفك" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        background: #f5f4f0;
+      }
+      @media (prefers-color-scheme: dark) {
+        html,
+        body {
+          background: #0d0e12;
+        }
+      }
+      body {
+        overflow: hidden;
+        /* no rubber-band bounce / pull-to-refresh in the installed app */
+        overscroll-behavior: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+      /* iOS zooms into inputs under 16px; keep every field at least 16px */
+      input,
+      textarea {
+        font-size: max(16px, 1em);
+      }
+    </style>
+  <link rel="icon" href="/masroofak/favicon.ico"/></head>
+
+  <body>
+    <noscript>محتاج تفعّل JavaScript عشان التطبيق يشتغل.</noscript>
+    <div id="root"></div>
+  <script src="/masroofak/_expo/static/js/web/__expo-metro-runtime-9f1a7b6acd20011e290bc79f0164ae37.js" defer></script><script src="/masroofak/_expo/static/js/web/__common-d3ea24cdcb8d59ece37027396e361e7f.js" defer></script><script src="/masroofak/_expo/static/js/web/entry-32c63169ba643ec61d1045476a788fa3.js" defer></script>
+</body>
+</html>
