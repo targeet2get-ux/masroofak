@@ -41,6 +41,12 @@
         display: flex;
         height: 100%;
         flex: 1;
+        box-sizing: border-box;
+        /* Keep content clear of the iPhone notch/status bar and home bar (app uses 0 insets on web) */
+        padding-top: env(safe-area-inset-top);
+        padding-bottom: env(safe-area-inset-bottom);
+        padding-left: env(safe-area-inset-left);
+        padding-right: env(safe-area-inset-right);
       }
       /* iOS zooms into inputs under 16px; keep every field at least 16px */
       input,
@@ -53,6 +59,6 @@
   <body>
     <noscript>محتاج تفعّل JavaScript عشان التطبيق يشتغل.</noscript>
     <div id="root"></div>
-  <script src="/masroofak/_expo/static/js/web/__expo-metro-runtime-9f1a7b6acd20011e290bc79f0164ae37.js" defer></script><script src="/masroofak/_expo/static/js/web/__common-d3ea24cdcb8d59ece37027396e361e7f.js" defer></script><script src="/masroofak/_expo/static/js/web/entry-32c63169ba643ec61d1045476a788fa3.js" defer></script>
+  <script src="/masroofak/_expo/static/js/web/__expo-metro-runtime-9f1a7b6acd20011e290bc79f0164ae37.js" defer></script><script src="/masroofak/_expo/static/js/web/__common-715b25bc6df12d5f677ed31e030ea829.js" defer></script><script src="/masroofak/_expo/static/js/web/entry-2aa2eabd5d20848f067a8114b4c640a3.js" defer></script>
 </body>
 </html>
